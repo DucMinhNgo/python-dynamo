@@ -1,0 +1,5 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "/Users/dustin/Desktop/python-dynamo/.vscode/excel-pq-symbols"
+    ]
+}

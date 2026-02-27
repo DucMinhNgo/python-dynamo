@@ -1,0 +1,7 @@
+FROM amazon/dynamodb-local:latest
+
+WORKDIR /home/dynamodblocal
+
+EXPOSE 8000
+
+CMD ["-jar", "DynamoDBLocal.jar", "-sharedDb", "-dbPath", "/home/dynamodblocal/data"]
